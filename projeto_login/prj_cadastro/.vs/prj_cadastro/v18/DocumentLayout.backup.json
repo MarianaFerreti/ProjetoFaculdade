@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|d:\\si\\prj_cadastro_mari\\prj_cadastro\\mod_geral.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|solutionrelative:mod_geral.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|D:\\SI\\prj_cadastro_mari\\prj_cadastro\\frm_cadastro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|solutionrelative:frm_cadastro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|D:\\SI\\prj_cadastro_mari\\prj_cadastro\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|D:\\SI\\prj_cadastro_mari\\prj_cadastro\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|solutionrelative:login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|D:\\SI\\prj_cadastro_mari\\prj_cadastro\\cadastrousu\u00E1rio.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{1A298FAF-77FE-414B-87D3-A7A2E9D9A500}|prj_cadastro.vbproj|solutionrelative:cadastrousu\u00E1rio.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_cadastro.vb [Design]",
+              "DocumentMoniker": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\frm_cadastro.vb",
+              "RelativeDocumentMoniker": "frm_cadastro.vb",
+              "ToolTip": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\frm_cadastro.vb [Design]",
+              "RelativeToolTip": "frm_cadastro.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-16T18:46:32.462Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mod_geral.vb",
+              "DocumentMoniker": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\mod_geral.vb",
+              "RelativeDocumentMoniker": "mod_geral.vb",
+              "ToolTip": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\mod_geral.vb",
+              "RelativeToolTip": "mod_geral.vb",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-16T19:08:16.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "login.vb",
+              "DocumentMoniker": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\login.vb",
+              "RelativeDocumentMoniker": "login.vb",
+              "ToolTip": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\login.vb",
+              "RelativeToolTip": "login.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-16T19:09:39.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "login.vb [Design]",
+              "DocumentMoniker": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\login.vb",
+              "RelativeDocumentMoniker": "login.vb",
+              "ToolTip": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\login.vb [Design]",
+              "RelativeToolTip": "login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-16T18:46:31.47Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cadastroUsu\u00E1rio.vb [Design]",
+              "DocumentMoniker": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\cadastroUsu\u00E1rio.vb",
+              "RelativeDocumentMoniker": "cadastroUsu\u00E1rio.vb",
+              "ToolTip": "D:\\SI\\prj_cadastro_mari\\prj_cadastro\\cadastroUsu\u00E1rio.vb [Design]",
+              "RelativeToolTip": "cadastroUsu\u00E1rio.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-16T18:57:27.274Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
